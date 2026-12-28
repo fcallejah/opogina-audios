@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:psc="http://podlove.org/simple-chapters">
+  <channel>
+    <title>OPÓgina GEH · Voz de mujer</title>
+    <link>https://fcallejah.github.io/opogina-geh/escuchar.html</link>
+    <atom:link href="https://fcallejah.github.io/opogina-audios/podcast-mujer.xml" rel="self" type="application/rss+xml"/>
+    <language>es</language>
+    <description>Los temas de la oposición de Geografía e Historia, leídos con voz sintética. Se añaden a medida que se graban, hasta los 72. Los textos son un borrador elaborado con ayuda de inteligencia artificial.</description>
+    <itunes:author>OPÓgina GEH</itunes:author>
+    <itunes:type>serial</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:category text="Education"/>
+    <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/podcast-mujer.jpg"/>
+    <image><url>https://fcallejah.github.io/opogina-geh/assets/audio/podcast-mujer.jpg</url><title>OPÓgina GEH · Voz de mujer</title><link>https://fcallejah.github.io/opogina-geh/escuchar.html</link></image>
+    <item>
+      <title>Tema 1. El espacio geográfico</title>
+      <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-1.html</link>
+      <guid isPermaLink="false">opogina-geh-tema-1-mujer</guid>
+      <pubDate>Sun, 27 Dec 2026 19:13:25 +0100</pubDate>
+      <description>Geografía. La concepción del espacio geográfico. Corrientes actuales del pensamiento geográfico. Voz sintética.</description>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-1-mujer.mp3" length="11520179" type="audio/mpeg"/>
+      <itunes:duration>1646</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-1.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:12" title="Introducción"/>
+        <psc:chapter start="00:01:33" title="1. El espacio geográfico: concepto, categorías y formas de análisis"/>
+        <psc:chapter start="00:06:55" title="2. De los saberes clásicos a la institucionalización científica"/>
+        <psc:chapter start="00:11:26" title="3. Renovación y pluralidad desde mediados del siglo XX"/>
+        <psc:chapter start="00:17:55" title="4. Debates y herramientas de la geografía contemporánea"/>
+        <psc:chapter start="00:22:23" title="5. Aplicación en el aula: un mismo problema, varias geografías"/>
+        <psc:chapter start="00:25:06" title="Conclusión"/>
+        <psc:chapter start="00:25:52" title="Claves para el estudio y la exposición"/>
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Tema 50. Las revoluciones rusas y la URSS</title>
+      <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-50.html</link>
+      <guid isPermaLink="false">opogina-geh-tema-50-mujer</guid>
+      <pubDate>Mon, 28 Dec 2026 03:51:08 +0100</pubDate>
+      <description>Historia. Las revoluciones rusas: creación, desarrollo y crisis de la URSS. Repercusiones internacionales. Voz sintética.</description>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-50-mujer.mp3" length="9065457" type="audio/mpeg"/>
+      <itunes:duration>1295</itunes:duration>
+      <itunes:episode>50</itunes:episode>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-50.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:14" title="Introducción"/>
+        <psc:chapter start="00:01:20" title="1. Las revoluciones rusas: de la autocracia a Octubre"/>
+        <psc:chapter start="00:06:08" title="2. La creación de la URSS (1917-1928)"/>
+        <psc:chapter start="00:08:52" title="3. Desarrollo del sistema soviético (1928-1964)"/>
+        <psc:chapter start="00:12:59" title="4. Crisis y disolución de la URSS (1964-1991)"/>
+        <psc:chapter start="00:16:29" title="5. Repercusiones internacionales"/>
+        <psc:chapter start="00:19:16" title="6. Aplicación en el aula"/>
+        <psc:chapter start="00:20:04" title="Conclusión"/>
+        <psc:chapter start="00:20:49" title="Claves para el estudio y la exposición"/>
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Tema 72. Feminismo, pacifismo y ecologismo</title>
+      <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-72.html</link>
+      <guid isPermaLink="false">opogina-geh-tema-72-mujer</guid>
+      <pubDate>Sun, 27 Dec 2026 23:02:00 +0100</pubDate>
+      <description>Mundo actual. Cambio social y movimientos alternativos. Feminismo, pacifismo y ecologismo. Voz sintética.</description>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-72-mujer.mp3" length="10627584" type="audio/mpeg"/>
+      <itunes:duration>1518</itunes:duration>
+      <itunes:episode>72</itunes:episode>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-72.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:13" title="Introducción"/>
+        <psc:chapter start="00:01:11" title="1. Cambio social y acción colectiva"/>
+        <psc:chapter start="00:04:10" title="2. El feminismo"/>
+        <psc:chapter start="00:10:07" title="3. El pacifismo"/>
+        <psc:chapter start="00:13:24" title="4. El ecologismo"/>
+        <psc:chapter start="00:18:23" title="5. Convergencias, resultados y límites"/>
+        <psc:chapter start="00:22:59" title="6. Aplicación en el aula"/>
+        <psc:chapter start="00:23:51" title="Conclusión"/>
+        <psc:chapter start="00:24:35" title="Claves para el estudio y la exposición"/>
+      </psc:chapters>
+    </item>
+  </channel>
+</rss>

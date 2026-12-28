@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:psc="http://podlove.org/simple-chapters">
+  <channel>
+    <title>OPÓgina GEH · Voz de hombre</title>
+    <link>https://fcallejah.github.io/opogina-geh/escuchar.html</link>
+    <atom:link href="https://fcallejah.github.io/opogina-audios/podcast-hombre.xml" rel="self" type="application/rss+xml"/>
+    <language>es</language>
+    <description>Los temas de la oposición de Geografía e Historia, leídos con voz sintética. Se añaden a medida que se graban, hasta los 72. Los textos son un borrador elaborado con ayuda de inteligencia artificial.</description>
+    <itunes:author>OPÓgina GEH</itunes:author>
+    <itunes:type>serial</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:category text="Education"/>
+    <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/podcast-hombre.jpg"/>
+    <image><url>https://fcallejah.github.io/opogina-geh/assets/audio/podcast-hombre.jpg</url><title>OPÓgina GEH · Voz de hombre</title><link>https://fcallejah.github.io/opogina-geh/escuchar.html</link></image>
+    <item>
+      <title>Tema 1. El espacio geográfico</title>
+      <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-1.html</link>
+      <guid isPermaLink="false">opogina-geh-tema-1-hombre</guid>
+      <pubDate>Sun, 27 Dec 2026 19:13:25 +0100</pubDate>
+      <description>Geografía. La concepción del espacio geográfico. Corrientes actuales del pensamiento geográfico. Voz sintética.</description>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-1-hombre.mp3" length="12195036" type="audio/mpeg"/>
+      <itunes:duration>1742</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-1.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:12" title="Introducción"/>
+        <psc:chapter start="00:01:38" title="1. El espacio geográfico: concepto, categorías y formas de análisis"/>
+        <psc:chapter start="00:07:15" title="2. De los saberes clásicos a la institucionalización científica"/>
+        <psc:chapter start="00:12:03" title="3. Renovación y pluralidad desde mediados del siglo XX"/>
+        <psc:chapter start="00:18:57" title="4. Debates y herramientas de la geografía contemporánea"/>
+        <psc:chapter start="00:23:34" title="5. Aplicación en el aula: un mismo problema, varias geografías"/>
+        <psc:chapter start="00:26:35" title="Conclusión"/>
+        <psc:chapter start="00:27:21" title="Claves para el estudio y la exposición"/>
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Tema 2. Método y técnicas de trabajo</title>
+      <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-2.html</link>
+      <guid isPermaLink="false">opogina-geh-tema-2-hombre</guid>
+      <pubDate>Mon, 28 Dec 2026 06:02:56 +0100</pubDate>
+      <description>Geografía. Metodología del trabajo geográfico. Técnicas de trabajo. Voz sintética.</description>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-2-hombre.mp3" length="9237283" type="audio/mpeg"/>
+      <itunes:duration>1320</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-2.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:11" title="Introducción"/>
+        <psc:chapter start="00:01:34" title="1. El método geográfico"/>
+        <psc:chapter start="00:04:03" title="2. Las fases de una investigación"/>
+        <psc:chapter start="00:05:42" title="3. La obtención de información"/>
+        <psc:chapter start="00:08:58" title="4. Las técnicas cartográficas"/>
+        <psc:chapter start="00:14:15" title="5. Técnicas estadísticas y gráficas"/>
+        <psc:chapter start="00:16:18" title="6. Fotografía aérea, teledetección y SIG"/>
+        <psc:chapter start="00:19:14" title="7. Aplicación en el aula"/>
+        <psc:chapter start="00:20:14" title="Conclusión"/>
+        <psc:chapter start="00:21:12" title="Claves para el estudio y la exposición"/>
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Tema 3. La diversidad del medio</title>
+      <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-3.html</link>
+      <guid isPermaLink="false">opogina-geh-tema-3-hombre</guid>
+      <pubDate>Mon, 28 Dec 2026 08:02:32 +0100</pubDate>
+      <description>Geografía. La diversidad del medio geográfico en el planeta. La interacción de factores ecogeográficos. Voz sintética.</description>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-3-hombre.mp3" length="8131039" type="audio/mpeg"/>
+      <itunes:duration>1162</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-3.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:13" title="Introducción"/>
+        <psc:chapter start="00:01:29" title="1. El medio geográfico como sistema"/>
+        <psc:chapter start="00:04:10" title="2. Los factores ecogeográficos y su interacción"/>
+        <psc:chapter start="00:08:32" title="3. Los grandes medios zonales"/>
+        <psc:chapter start="00:12:54" title="4. Montañas, costas y humedales: la ruptura de la zonalidad"/>
+        <psc:chapter start="00:14:50" title="5. El factor humano y la conservación de la diversidad"/>
+        <psc:chapter start="00:16:44" title="6. Aplicación en el aula"/>
+        <psc:chapter start="00:17:43" title="Conclusión"/>
+        <psc:chapter start="00:18:33" title="Claves para el estudio y la exposición"/>
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Tema 4. Climas y zonas bioclimáticas</title>
+      <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-4.html</link>
+      <guid isPermaLink="false">opogina-geh-tema-4-hombre</guid>
+      <pubDate>Mon, 28 Dec 2026 10:58:48 +0100</pubDate>
+      <description>Geografía. Climas y zonas bioclimáticas. El tiempo y el clima como condicionantes de las actividades humanas. Voz sintética.</description>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-4-hombre.mp3" length="7739435" type="audio/mpeg"/>
+      <itunes:duration>1106</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-4.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:13" title="Introducción"/>
+        <psc:chapter start="00:01:24" title="1. Tiempo, clima y sistema climático"/>
+        <psc:chapter start="00:04:22" title="2. Las clasificaciones y las zonas bioclimáticas"/>
+        <psc:chapter start="00:08:30" title="3. El tiempo y el clima como condicionantes"/>
+        <psc:chapter start="00:12:34" title="4. Riesgos climáticos y cambio climático"/>
+        <psc:chapter start="00:15:45" title="5. Aplicación en el aula"/>
+        <psc:chapter start="00:16:48" title="Conclusión"/>
+        <psc:chapter start="00:17:34" title="Claves para el estudio y la exposición"/>
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Tema 5. La acción humana sobre el medio</title>
+      <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-5.html</link>
+      <guid isPermaLink="false">opogina-geh-tema-5-hombre</guid>
+      <pubDate>Mon, 28 Dec 2026 13:05:47 +0100</pubDate>
+      <description>Geografía. La acción humana sobre el medio. Problemática actual. Voz sintética.</description>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-5-hombre.mp3" length="7956363" type="audio/mpeg"/>
+      <itunes:duration>1137</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-5.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:11" title="Introducción"/>
+        <psc:chapter start="00:01:17" title="1. Sociedad y medio: conceptos e interpretaciones"/>
+        <psc:chapter start="00:03:59" title="2. Las etapas de la transformación"/>
+        <psc:chapter start="00:06:27" title="3. La problemática actual"/>
+        <psc:chapter start="00:11:58" title="4. Una crisis desigual"/>
+        <psc:chapter start="00:13:22" title="5. Las respuestas"/>
+        <psc:chapter start="00:16:13" title="6. Aplicación en el aula"/>
+        <psc:chapter start="00:17:18" title="Conclusión"/>
+        <psc:chapter start="00:18:08" title="Claves para el estudio y la exposición"/>
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Tema 6. La población mundial</title>
+      <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-6.html</link>
+      <guid isPermaLink="false">opogina-geh-tema-6-hombre</guid>
+      <pubDate>Mon, 28 Dec 2026 16:07:42 +0100</pubDate>
+      <description>Geografía. La población mundial: modelos demográficos y desigualdades espaciales. Voz sintética.</description>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-6-hombre.mp3" length="7519664" type="audio/mpeg"/>
+      <itunes:duration>1074</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-6.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:12" title="Introducción"/>
+        <psc:chapter start="00:01:23" title="1. La población mundial: fuentes, indicadores y distribución"/>
+        <psc:chapter start="00:03:49" title="2. Los modelos demográficos"/>
+        <psc:chapter start="00:08:15" title="3. Las desigualdades espaciales"/>
+        <psc:chapter start="00:12:38" title="4. Políticas y perspectivas"/>
+        <psc:chapter start="00:15:17" title="5. Aplicación en el aula"/>
+        <psc:chapter start="00:16:16" title="Conclusión"/>
+        <psc:chapter start="00:17:05" title="Claves para el estudio y la exposición"/>
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Tema 50. Las revoluciones rusas y la URSS</title>
+      <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-50.html</link>
+      <guid isPermaLink="false">opogina-geh-tema-50-hombre</guid>
+      <pubDate>Mon, 28 Dec 2026 01:38:33 +0100</pubDate>
+      <description>Historia. Las revoluciones rusas: creación, desarrollo y crisis de la URSS. Repercusiones internacionales. Voz sintética.</description>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-50-hombre.mp3" length="9787690" type="audio/mpeg"/>
+      <itunes:duration>1398</itunes:duration>
+      <itunes:episode>50</itunes:episode>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-50.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:15" title="Introducción"/>
+        <psc:chapter start="00:01:27" title="1. Las revoluciones rusas: de la autocracia a Octubre"/>
+        <psc:chapter start="00:06:38" title="2. La creación de la URSS (1917-1928)"/>
+        <psc:chapter start="00:09:30" title="3. Desarrollo del sistema soviético (1928-1964)"/>
+        <psc:chapter start="00:13:58" title="4. Crisis y disolución de la URSS (1964-1991)"/>
+        <psc:chapter start="00:17:49" title="5. Repercusiones internacionales"/>
+        <psc:chapter start="00:20:48" title="6. Aplicación en el aula"/>
+        <psc:chapter start="00:21:40" title="Conclusión"/>
+        <psc:chapter start="00:22:28" title="Claves para el estudio y la exposición"/>
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Tema 72. Feminismo, pacifismo y ecologismo</title>
+      <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-72.html</link>
+      <guid isPermaLink="false">opogina-geh-tema-72-hombre</guid>
+      <pubDate>Sun, 27 Dec 2026 19:13:25 +0100</pubDate>
+      <description>Mundo actual. Cambio social y movimientos alternativos. Feminismo, pacifismo y ecologismo. Voz sintética.</description>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-72-hombre.mp3" length="11371489" type="audio/mpeg"/>
+      <itunes:duration>1624</itunes:duration>
+      <itunes:episode>72</itunes:episode>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-72.jpg"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:14" title="Introducción"/>
+        <psc:chapter start="00:01:15" title="1. Cambio social y acción colectiva"/>
+        <psc:chapter start="00:04:21" title="2. El feminismo"/>
+        <psc:chapter start="00:10:56" title="3. El pacifismo"/>
+        <psc:chapter start="00:14:24" title="4. El ecologismo"/>
+        <psc:chapter start="00:19:40" title="5. Convergencias, resultados y límites"/>
+        <psc:chapter start="00:24:37" title="6. Aplicación en el aula"/>
+        <psc:chapter start="00:25:31" title="Conclusión"/>
+        <psc:chapter start="00:26:17" title="Claves para el estudio y la exposición"/>
+      </psc:chapters>
+    </item>
+  </channel>
+</rss>
