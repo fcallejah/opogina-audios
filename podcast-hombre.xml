@@ -22,7 +22,7 @@
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-1-hombre.mp3" length="12195036" type="audio/mpeg"/>
       <itunes:duration>1742</itunes:duration>
       <itunes:episode>1</itunes:episode>
-      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-1.jpg"/>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-1.jpg?v=1409e3ab"/>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:12" title="Introducción"/>
         <psc:chapter start="00:01:38" title="1. El espacio geográfico: concepto, categorías y formas de análisis"/>
@@ -40,21 +40,21 @@
       <guid isPermaLink="false">opogina-geh-tema-2-hombre</guid>
       <pubDate>Mon, 28 Dec 2026 06:02:56 +0100</pubDate>
       <description>Geografía. Metodología del trabajo geográfico. Técnicas de trabajo. Voz sintética.</description>
-      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-2-hombre.mp3" length="9237283" type="audio/mpeg"/>
-      <itunes:duration>1320</itunes:duration>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-2-hombre.mp3" length="9388483" type="audio/mpeg"/>
+      <itunes:duration>1341</itunes:duration>
       <itunes:episode>2</itunes:episode>
-      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-2.jpg"/>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-2.jpg?v=eb723017"/>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:11" title="Introducción"/>
-        <psc:chapter start="00:01:34" title="1. El método geográfico"/>
-        <psc:chapter start="00:04:03" title="2. Las fases de una investigación"/>
-        <psc:chapter start="00:05:42" title="3. La obtención de información"/>
-        <psc:chapter start="00:08:58" title="4. Las técnicas cartográficas"/>
-        <psc:chapter start="00:14:15" title="5. Técnicas estadísticas y gráficas"/>
-        <psc:chapter start="00:16:18" title="6. Fotografía aérea, teledetección y SIG"/>
-        <psc:chapter start="00:19:14" title="7. Aplicación en el aula"/>
-        <psc:chapter start="00:20:14" title="Conclusión"/>
-        <psc:chapter start="00:21:12" title="Claves para el estudio y la exposición"/>
+        <psc:chapter start="00:01:35" title="1. El método geográfico"/>
+        <psc:chapter start="00:04:06" title="2. Las fases de una investigación"/>
+        <psc:chapter start="00:05:46" title="3. La obtención de información"/>
+        <psc:chapter start="00:09:04" title="4. Las técnicas cartográficas"/>
+        <psc:chapter start="00:14:23" title="5. Técnicas estadísticas y gráficas"/>
+        <psc:chapter start="00:16:27" title="6. Fotografía aérea, teledetección y SIG"/>
+        <psc:chapter start="00:19:27" title="7. Aplicación en el aula y normativa"/>
+        <psc:chapter start="00:20:29" title="Conclusión"/>
+        <psc:chapter start="00:21:28" title="Claves para el estudio y la exposición"/>
       </psc:chapters>
     </item>
     <item>
@@ -66,7 +66,7 @@
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-3-hombre.mp3" length="8131039" type="audio/mpeg"/>
       <itunes:duration>1162</itunes:duration>
       <itunes:episode>3</itunes:episode>
-      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-3.jpg"/>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-3.jpg?v=287ce3f2"/>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:13" title="Introducción"/>
         <psc:chapter start="00:01:29" title="1. El medio geográfico como sistema"/>
@@ -88,7 +88,7 @@
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-4-hombre.mp3" length="7739435" type="audio/mpeg"/>
       <itunes:duration>1106</itunes:duration>
       <itunes:episode>4</itunes:episode>
-      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-4.jpg"/>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-4.jpg?v=a89dfdc2"/>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:13" title="Introducción"/>
         <psc:chapter start="00:01:24" title="1. Tiempo, clima y sistema climático"/>
@@ -109,7 +109,7 @@
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-5-hombre.mp3" length="7956363" type="audio/mpeg"/>
       <itunes:duration>1137</itunes:duration>
       <itunes:episode>5</itunes:episode>
-      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-5.jpg"/>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-5.jpg?v=527a16f0"/>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:11" title="Introducción"/>
         <psc:chapter start="00:01:17" title="1. Sociedad y medio: conceptos e interpretaciones"/>
@@ -131,7 +131,7 @@
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-6-hombre.mp3" length="7622732" type="audio/mpeg"/>
       <itunes:duration>1089</itunes:duration>
       <itunes:episode>6</itunes:episode>
-      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-6.jpg"/>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-6.jpg?v=5864412a"/>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:12" title="Introducción"/>
         <psc:chapter start="00:01:24" title="1. La población mundial: fuentes, indicadores y distribución"/>
@@ -152,7 +152,7 @@
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-7-hombre.mp3" length="8518611" type="audio/mpeg"/>
       <itunes:duration>1217</itunes:duration>
       <itunes:episode>7</itunes:episode>
-      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-7.jpg"/>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-7.jpg?v=488f6928"/>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:14" title="Introducción"/>
         <psc:chapter start="00:01:17" title="1. El espacio rural y el espacio agrario"/>
@@ -173,7 +173,7 @@
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-50-hombre.mp3" length="9787690" type="audio/mpeg"/>
       <itunes:duration>1398</itunes:duration>
       <itunes:episode>50</itunes:episode>
-      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-50.jpg"/>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-50.jpg?v=0b24756b"/>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:15" title="Introducción"/>
         <psc:chapter start="00:01:27" title="1. Las revoluciones rusas: de la autocracia a Octubre"/>
@@ -195,7 +195,7 @@
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-72-hombre.mp3" length="11371489" type="audio/mpeg"/>
       <itunes:duration>1624</itunes:duration>
       <itunes:episode>72</itunes:episode>
-      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-72.jpg"/>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-72.jpg?v=f91aad5c"/>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:14" title="Introducción"/>
         <psc:chapter start="00:01:15" title="1. Cambio social y acción colectiva"/>

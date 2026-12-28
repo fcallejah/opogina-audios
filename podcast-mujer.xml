@@ -22,7 +22,7 @@
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-1-mujer.mp3" length="11520179" type="audio/mpeg"/>
       <itunes:duration>1646</itunes:duration>
       <itunes:episode>1</itunes:episode>
-      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-1.jpg"/>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-1.jpg?v=1409e3ab"/>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:12" title="Introducción"/>
         <psc:chapter start="00:01:33" title="1. El espacio geográfico: concepto, categorías y formas de análisis"/>
@@ -43,7 +43,7 @@
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-50-mujer.mp3" length="9065457" type="audio/mpeg"/>
       <itunes:duration>1295</itunes:duration>
       <itunes:episode>50</itunes:episode>
-      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-50.jpg"/>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-50.jpg?v=0b24756b"/>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:14" title="Introducción"/>
         <psc:chapter start="00:01:20" title="1. Las revoluciones rusas: de la autocracia a Octubre"/>
@@ -65,7 +65,7 @@
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-72-mujer.mp3" length="10627584" type="audio/mpeg"/>
       <itunes:duration>1518</itunes:duration>
       <itunes:episode>72</itunes:episode>
-      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/tema-72.jpg"/>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-72.jpg?v=f91aad5c"/>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:13" title="Introducción"/>
         <psc:chapter start="00:01:11" title="1. Cambio social y acción colectiva"/>
