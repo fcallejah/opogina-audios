@@ -6,13 +6,13 @@
     <atom:link href="https://fcallejah.github.io/opogina-audios/podcast-mujer.xml" rel="self" type="application/rss+xml"/>
     <language>es</language>
     <description>Los temas de la oposición de Geografía e Historia, leídos con voz sintética. Se añaden a medida que se graban, hasta los 72. Los textos son un borrador elaborado con ayuda de inteligencia artificial.</description>
-    <itunes:author>OPÓgina GEH</itunes:author>
+    <itunes:author>Francisco Calleja Hidalgo</itunes:author>
     <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:category text="Education"/>
-    <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/podcast-mujer.jpg"/>
-    <image><url>https://fcallejah.github.io/opogina-geh/assets/audio/podcast-mujer.jpg</url><title>OPÓgina GEH · Voz de mujer</title><link>https://fcallejah.github.io/opogina-geh/escuchar.html</link></image>
+    <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/podcast-voz-mujer.jpg"/>
+    <image><url>https://fcallejah.github.io/opogina-geh/assets/audio/podcast-voz-mujer.jpg</url><title>OPÓgina GEH · Voz de mujer</title><link>https://fcallejah.github.io/opogina-geh/escuchar.html</link></image>
     <item>
       <title>Tema 1. El espacio geográfico</title>
       <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-1.html</link>
