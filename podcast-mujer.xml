@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:psc="http://podlove.org/simple-chapters">
   <channel>
-    <title>OPÓgina GEH · Voz de mujer</title>
+    <title>OPÓgina GEH · Voz femenina</title>
     <link>https://fcallejah.github.io/opogina-geh/escuchar.html</link>
     <atom:link href="https://fcallejah.github.io/opogina-audios/podcast-mujer.xml" rel="self" type="application/rss+xml"/>
     <language>es</language>
@@ -11,8 +11,8 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:category text="Education"/>
-    <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratula2-mujer.jpg?v=808a56c7"/>
-    <image><url>https://fcallejah.github.io/opogina-geh/assets/audio/caratula2-mujer.jpg?v=808a56c7</url><title>OPÓgina GEH · Voz de mujer</title><link>https://fcallejah.github.io/opogina-geh/escuchar.html</link></image>
+    <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratula2-mujer.jpg?v=9a2220c0"/>
+    <image><url>https://fcallejah.github.io/opogina-geh/assets/audio/caratula2-mujer.jpg?v=9a2220c0</url><title>OPÓgina GEH · Voz femenina</title><link>https://fcallejah.github.io/opogina-geh/escuchar.html</link></image>
     <item>
       <title>Tema 1. El espacio geográfico</title>
       <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-1.html</link>
