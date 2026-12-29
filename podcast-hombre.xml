@@ -257,8 +257,8 @@
       <guid isPermaLink="false">opogina-geh-tema-72-hombre</guid>
       <pubDate>Sun, 27 Dec 2026 19:13:25 +0100</pubDate>
       <description>Mundo actual. Cambio social y movimientos alternativos. Feminismo, pacifismo y ecologismo. Voz sintética.</description>
-      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-72-hombre.mp3" length="13115581" type="audio/mpeg"/>
-      <itunes:duration>1874</itunes:duration>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-72-hombre.mp3" length="13489045" type="audio/mpeg"/>
+      <itunes:duration>1927</itunes:duration>
       <itunes:episode>72</itunes:episode>
       <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-72.jpg?v=f91aad5c"/>
       <psc:chapters version="1.2">
@@ -266,11 +266,11 @@
         <psc:chapter start="00:01:16" title="1. Cambio social y acción colectiva"/>
         <psc:chapter start="00:05:19" title="2. El feminismo"/>
         <psc:chapter start="00:12:38" title="3. El pacifismo"/>
-        <psc:chapter start="00:16:42" title="4. El ecologismo"/>
-        <psc:chapter start="00:22:44" title="5. Convergencias, resultados y límites"/>
-        <psc:chapter start="00:28:44" title="6. Aplicación en el aula y normativa"/>
-        <psc:chapter start="00:29:39" title="Conclusión"/>
-        <psc:chapter start="00:30:25" title="Claves para el estudio y la exposición"/>
+        <psc:chapter start="00:17:35" title="4. El ecologismo"/>
+        <psc:chapter start="00:23:37" title="5. Convergencias, resultados y límites"/>
+        <psc:chapter start="00:29:38" title="6. Aplicación en el aula y normativa"/>
+        <psc:chapter start="00:30:32" title="Conclusión"/>
+        <psc:chapter start="00:31:19" title="Claves para el estudio y la exposición"/>
       </psc:chapters>
     </item>
   </channel>
