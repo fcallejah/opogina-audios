@@ -63,8 +63,8 @@
       <guid isPermaLink="false">opogina-geh-tema-3-hombre</guid>
       <pubDate>Mon, 28 Dec 2026 08:02:32 +0100</pubDate>
       <description>Geografía. La diversidad del medio geográfico en el planeta. La interacción de factores ecogeográficos. Voz sintética.</description>
-      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-3-hombre.mp3" length="8740627" type="audio/mpeg"/>
-      <itunes:duration>1249</itunes:duration>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-3-hombre.mp3" length="9020347" type="audio/mpeg"/>
+      <itunes:duration>1288</itunes:duration>
       <itunes:episode>3</itunes:episode>
       <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-3.jpg?v=287ce3f2"/>
       <psc:chapters version="1.2">
@@ -74,9 +74,9 @@
         <psc:chapter start="00:09:50" title="3. Los grandes medios zonales"/>
         <psc:chapter start="00:14:16" title="4. Montañas, costas y humedales: la ruptura de la zonalidad"/>
         <psc:chapter start="00:16:12" title="5. El factor humano y la conservación de la diversidad"/>
-        <psc:chapter start="00:18:09" title="6. Aplicación en el aula y normativa"/>
-        <psc:chapter start="00:19:10" title="Conclusión"/>
-        <psc:chapter start="00:20:00" title="Claves para el estudio y la exposición"/>
+        <psc:chapter start="00:18:49" title="6. Aplicación en el aula y normativa"/>
+        <psc:chapter start="00:19:50" title="Conclusión"/>
+        <psc:chapter start="00:20:40" title="Claves para el estudio y la exposición"/>
       </psc:chapters>
     </item>
     <item>
@@ -189,7 +189,7 @@
       <title>Tema 9. Las actividades terciarias</title>
       <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-9.html</link>
       <guid isPermaLink="false">opogina-geh-tema-9-hombre</guid>
-      <pubDate>Tue, 29 Dec 2026 12:16:05 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 13:16:05 +0100</pubDate>
       <description>Geografía. Las actividades terciarias en las economías desarrolladas. Voz sintética.</description>
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-9-hombre.mp3" length="8419795" type="audio/mpeg"/>
       <itunes:duration>1203</itunes:duration>
