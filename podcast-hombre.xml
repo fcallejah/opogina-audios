@@ -128,8 +128,8 @@
       <guid isPermaLink="false">opogina-geh-tema-6-hombre</guid>
       <pubDate>Mon, 28 Dec 2026 16:07:42 +0100</pubDate>
       <description>Geografía. La población mundial: modelos demográficos y desigualdades espaciales. Voz sintética.</description>
-      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-6-hombre.mp3" length="7622732" type="audio/mpeg"/>
-      <itunes:duration>1089</itunes:duration>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-6-hombre.mp3" length="7811228" type="audio/mpeg"/>
+      <itunes:duration>1116</itunes:duration>
       <itunes:episode>6</itunes:episode>
       <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-6.jpg?v=5864412a"/>
       <psc:chapters version="1.2">
@@ -137,10 +137,10 @@
         <psc:chapter start="00:01:24" title="1. La población mundial: fuentes, indicadores y distribución"/>
         <psc:chapter start="00:03:53" title="2. Los modelos demográficos"/>
         <psc:chapter start="00:08:19" title="3. Las desigualdades espaciales"/>
-        <psc:chapter start="00:12:46" title="4. Políticas y perspectivas"/>
-        <psc:chapter start="00:15:26" title="5. Aplicación en el aula y normativa"/>
-        <psc:chapter start="00:16:25" title="Conclusión"/>
-        <psc:chapter start="00:17:15" title="Claves para el estudio y la exposición"/>
+        <psc:chapter start="00:13:13" title="4. Políticas y perspectivas"/>
+        <psc:chapter start="00:15:53" title="5. Aplicación en el aula y normativa"/>
+        <psc:chapter start="00:16:52" title="Conclusión"/>
+        <psc:chapter start="00:17:42" title="Claves para el estudio y la exposición"/>
       </psc:chapters>
     </item>
     <item>
