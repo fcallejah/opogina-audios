@@ -168,7 +168,7 @@
       <title>Tema 8. Industria y fuentes de energía</title>
       <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-8.html</link>
       <guid isPermaLink="false">opogina-geh-tema-8-hombre</guid>
-      <pubDate>Tue, 29 Dec 2026 10:03:41 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 11:03:41 +0100</pubDate>
       <description>Geografía. El espacio y la actividad industrial. Materias primas y fuentes de energía. Voz sintética.</description>
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-8-hombre.mp3" length="9358008" type="audio/mpeg"/>
       <itunes:duration>1337</itunes:duration>
@@ -183,6 +183,27 @@
         <psc:chapter start="00:19:35" title="5. Aplicación en el aula y normativa"/>
         <psc:chapter start="00:20:37" title="Conclusión"/>
         <psc:chapter start="00:21:33" title="Claves para el estudio y la exposición"/>
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Tema 9. Las actividades terciarias</title>
+      <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-9.html</link>
+      <guid isPermaLink="false">opogina-geh-tema-9-hombre</guid>
+      <pubDate>Tue, 29 Dec 2026 12:16:05 +0000</pubDate>
+      <description>Geografía. Las actividades terciarias en las economías desarrolladas. Voz sintética.</description>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-9-hombre.mp3" length="8419795" type="audio/mpeg"/>
+      <itunes:duration>1203</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-9.jpg?v=70b7fa22"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:11" title="Introducción"/>
+        <psc:chapter start="00:01:16" title="1. Concepto, clasificación y crecimiento de los servicios"/>
+        <psc:chapter start="00:05:14" title="2. La localización de los servicios"/>
+        <psc:chapter start="00:07:42" title="3. Las grandes ramas"/>
+        <psc:chapter start="00:15:02" title="4. Balance y retos"/>
+        <psc:chapter start="00:17:19" title="5. Aplicación en el aula y normativa"/>
+        <psc:chapter start="00:18:22" title="Conclusión"/>
+        <psc:chapter start="00:19:20" title="Claves para el estudio y la exposición"/>
       </psc:chapters>
     </item>
     <item>
