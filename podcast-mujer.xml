@@ -62,20 +62,20 @@
       <guid isPermaLink="false">opogina-geh-tema-72-mujer</guid>
       <pubDate>Sun, 27 Dec 2026 23:02:00 +0100</pubDate>
       <description>Mundo actual. Cambio social y movimientos alternativos. Feminismo, pacifismo y ecologismo. Voz sintética.</description>
-      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-72-mujer.mp3" length="10627584" type="audio/mpeg"/>
-      <itunes:duration>1518</itunes:duration>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-72-mujer.mp3" length="12126228" type="audio/mpeg"/>
+      <itunes:duration>1732</itunes:duration>
       <itunes:episode>72</itunes:episode>
       <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-72.jpg?v=f91aad5c"/>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:13" title="Introducción"/>
         <psc:chapter start="00:01:11" title="1. Cambio social y acción colectiva"/>
-        <psc:chapter start="00:04:10" title="2. El feminismo"/>
-        <psc:chapter start="00:10:07" title="3. El pacifismo"/>
-        <psc:chapter start="00:13:24" title="4. El ecologismo"/>
-        <psc:chapter start="00:18:23" title="5. Convergencias, resultados y límites"/>
-        <psc:chapter start="00:22:59" title="6. Aplicación en el aula"/>
-        <psc:chapter start="00:23:51" title="Conclusión"/>
-        <psc:chapter start="00:24:35" title="Claves para el estudio y la exposición"/>
+        <psc:chapter start="00:04:58" title="2. El feminismo"/>
+        <psc:chapter start="00:11:32" title="3. El pacifismo"/>
+        <psc:chapter start="00:15:21" title="4. El ecologismo"/>
+        <psc:chapter start="00:21:02" title="5. Convergencias, resultados y límites"/>
+        <psc:chapter start="00:26:33" title="6. Aplicación en el aula y normativa"/>
+        <psc:chapter start="00:27:26" title="Conclusión"/>
+        <psc:chapter start="00:28:09" title="Claves para el estudio y la exposición"/>
       </psc:chapters>
     </item>
   </channel>
