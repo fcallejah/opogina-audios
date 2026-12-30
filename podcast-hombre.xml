@@ -251,10 +251,32 @@
       </psc:chapters>
     </item>
     <item>
+      <title>Tema 34. La América hispánica</title>
+      <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-34.html</link>
+      <guid isPermaLink="false">opogina-geh-tema-34-hombre</guid>
+      <pubDate>Wed, 30 Dec 2026 22:56:47 +0000</pubDate>
+      <description>Historia. Conquista, colonización y administración de la América hispánica en los siglos XVI al XVIII. Voz sintética.</description>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-34-hombre.mp3" length="9794745" type="audio/mpeg"/>
+      <itunes:duration>1399</itunes:duration>
+      <itunes:episode>34</itunes:episode>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-34.jpg?v=abd02967"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:14" title="Introducción"/>
+        <psc:chapter start="00:01:38" title="1. La conquista: de las Antillas al continente"/>
+        <psc:chapter start="00:05:56" title="2. La controversia sobre la legitimidad"/>
+        <psc:chapter start="00:08:32" title="3. El gobierno de las Indias"/>
+        <psc:chapter start="00:11:43" title="4. La colonización: población, economía y sociedad"/>
+        <psc:chapter start="00:17:48" title="5. Del pacto del siglo XVII a las reformas del XVIII"/>
+        <psc:chapter start="00:20:30" title="6. Aplicación en el aula y normativa"/>
+        <psc:chapter start="00:21:32" title="Conclusión"/>
+        <psc:chapter start="00:22:23" title="Claves para el estudio y la exposición"/>
+      </psc:chapters>
+    </item>
+    <item>
       <title>Tema 44. La independencia de América Latina</title>
       <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-44.html</link>
       <guid isPermaLink="false">opogina-geh-tema-44-hombre</guid>
-      <pubDate>Wed, 30 Dec 2026 19:44:31 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 20:44:32 +0100</pubDate>
       <description>Historia. El proceso de independencia de América Latina. Voz sintética.</description>
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-44-hombre.mp3" length="11188508" type="audio/mpeg"/>
       <itunes:duration>1598</itunes:duration>
