@@ -40,21 +40,21 @@
       <guid isPermaLink="false">opogina-geh-tema-2-hombre</guid>
       <pubDate>Mon, 28 Dec 2026 06:02:56 +0100</pubDate>
       <description>Geografía. Metodología del trabajo geográfico. Técnicas de trabajo. Voz sintética.</description>
-      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-2-hombre.mp3" length="9684835" type="audio/mpeg"/>
-      <itunes:duration>1384</itunes:duration>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-2-hombre.mp3" length="11209183" type="audio/mpeg"/>
+      <itunes:duration>1601</itunes:duration>
       <itunes:episode>2</itunes:episode>
       <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-2.jpg?v=eb723017"/>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:11" title="Introducción"/>
         <psc:chapter start="00:01:35" title="1. El método geográfico"/>
-        <psc:chapter start="00:04:38" title="2. Las fases de una investigación"/>
-        <psc:chapter start="00:06:18" title="3. La obtención de información"/>
-        <psc:chapter start="00:09:36" title="4. Las técnicas cartográficas"/>
-        <psc:chapter start="00:15:05" title="5. Técnicas estadísticas y gráficas"/>
-        <psc:chapter start="00:17:10" title="6. Fotografía aérea, teledetección y SIG"/>
-        <psc:chapter start="00:20:09" title="7. Aplicación en el aula y normativa"/>
-        <psc:chapter start="00:21:12" title="Conclusión"/>
-        <psc:chapter start="00:22:10" title="Claves para el estudio y la exposición"/>
+        <psc:chapter start="00:05:11" title="2. Las fases de una investigación"/>
+        <psc:chapter start="00:06:51" title="3. La obtención de información"/>
+        <psc:chapter start="00:10:09" title="4. Las técnicas cartográficas"/>
+        <psc:chapter start="00:16:57" title="5. Técnicas estadísticas y gráficas"/>
+        <psc:chapter start="00:20:47" title="6. Fotografía aérea, teledetección y SIG"/>
+        <psc:chapter start="00:23:46" title="7. Aplicación en el aula y normativa"/>
+        <psc:chapter start="00:24:49" title="Conclusión"/>
+        <psc:chapter start="00:25:48" title="Claves para el estudio y la exposición"/>
       </psc:chapters>
     </item>
     <item>
