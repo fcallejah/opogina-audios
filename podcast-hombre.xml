@@ -11,8 +11,8 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:category text="Education"/>
-    <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratula2-hombre.jpg?v=e7c37c30"/>
-    <image><url>https://fcallejah.github.io/opogina-geh/assets/audio/caratula2-hombre.jpg?v=e7c37c30</url><title>OPÓgina GEH · Voz masculina</title><link>https://fcallejah.github.io/opogina-geh/escuchar.html</link></image>
+    <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratula2-hombre.jpg?v=ae63dff3"/>
+    <image><url>https://fcallejah.github.io/opogina-geh/assets/audio/caratula2-hombre.jpg?v=ae63dff3</url><title>OPÓgina GEH · Voz masculina</title><link>https://fcallejah.github.io/opogina-geh/escuchar.html</link></image>
     <item>
       <title>Tema 1. El espacio geográfico</title>
       <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-1.html</link>
@@ -238,7 +238,7 @@
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-11-hombre.mp3" length="8346736" type="audio/mpeg"/>
       <itunes:duration>1192</itunes:duration>
       <itunes:episode>11</itunes:episode>
-      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-11.jpg?v=9ef58ce7"/>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-11.jpg?v=86b6bc65"/>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:14" title="Introducción"/>
         <psc:chapter start="00:01:24" title="1. De la Comunidad a la Unión de veintisiete Estados"/>
@@ -254,7 +254,7 @@
       <title>Tema 34. La América hispánica</title>
       <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-34.html</link>
       <guid isPermaLink="false">opogina-geh-tema-34-hombre</guid>
-      <pubDate>Wed, 30 Dec 2026 22:56:47 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 23:56:48 +0100</pubDate>
       <description>Historia. Conquista, colonización y administración de la América hispánica en los siglos XVI al XVIII. Voz sintética.</description>
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-34-hombre.mp3" length="9794745" type="audio/mpeg"/>
       <itunes:duration>1399</itunes:duration>
