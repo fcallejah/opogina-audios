@@ -363,7 +363,7 @@
       <title>Tema 17. La península ibérica: relieve, clima y vegetación</title>
       <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-17.html</link>
       <guid isPermaLink="false">opogina-geh-tema-17-hombre</guid>
-      <pubDate>Fri, 01 Jan 2027 14:31:07 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 15:31:08 +0100</pubDate>
       <description>Geografía. La península ibérica: relieve, clima y vegetación. Diversidad regional de la España peninsular e insular. Voz sintética.</description>
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-17-hombre.mp3" length="9955282" type="audio/mpeg"/>
       <itunes:duration>1422</itunes:duration>
@@ -379,6 +379,28 @@
         <psc:chapter start="00:20:46" title="6. Aplicación en el aula y normativa"/>
         <psc:chapter start="00:21:50" title="Conclusión"/>
         <psc:chapter start="00:22:39" title="Claves para el estudio y la exposición"/>
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Tema 18. La ordenación territorial de España</title>
+      <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-18.html</link>
+      <guid isPermaLink="false">opogina-geh-tema-18-hombre</guid>
+      <pubDate>Fri, 01 Jan 2027 17:56:44 +0000</pubDate>
+      <description>Geografía. La actual ordenación territorial del Estado español. Raíces históricas. Voz sintética.</description>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-18-hombre.mp3" length="12467436" type="audio/mpeg"/>
+      <itunes:duration>1781</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-18.jpg?v=fc652c93"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:19" title="Introducción"/>
+        <psc:chapter start="00:01:36" title="1. Los principios constitucionales de un Estado compuesto"/>
+        <psc:chapter start="00:06:58" title="2. La ordenación territorial vigente"/>
+        <psc:chapter start="00:16:26" title="3. Las raíces históricas hasta el Antiguo Régimen"/>
+        <psc:chapter start="00:19:17" title="4. Del Estado liberal al franquismo"/>
+        <psc:chapter start="00:24:03" title="5. Balance y debates actuales"/>
+        <psc:chapter start="00:26:20" title="6. Aplicación en el aula y normativa"/>
+        <psc:chapter start="00:27:39" title="Conclusión"/>
+        <psc:chapter start="00:28:30" title="Claves para el estudio y la exposición"/>
       </psc:chapters>
     </item>
     <item>
