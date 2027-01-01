@@ -19,19 +19,19 @@
       <guid isPermaLink="false">opogina-geh-tema-1-hombre</guid>
       <pubDate>Sun, 27 Dec 2026 19:13:25 +0100</pubDate>
       <description>Geografía. La concepción del espacio geográfico. Corrientes actuales del pensamiento geográfico. Voz sintética.</description>
-      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-1-hombre.mp3" length="13958028" type="audio/mpeg"/>
-      <itunes:duration>1994</itunes:duration>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-1-hombre.mp3" length="14238756" type="audio/mpeg"/>
+      <itunes:duration>2034</itunes:duration>
       <itunes:episode>1</itunes:episode>
       <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-1.jpg?v=1409e3ab"/>
       <psc:chapters version="1.2">
-        <psc:chapter start="00:00:13" title="Introducción"/>
-        <psc:chapter start="00:01:39" title="1. El espacio geográfico: concepto, categorías y formas de análisis"/>
-        <psc:chapter start="00:07:47" title="2. De los saberes clásicos a la institucionalización científica"/>
-        <psc:chapter start="00:13:03" title="3. Renovación y pluralidad desde mediados del siglo XX"/>
-        <psc:chapter start="00:21:00" title="4. Debates y herramientas de la geografía contemporánea"/>
-        <psc:chapter start="00:27:43" title="5. Aplicación en el aula y normativa: un mismo problema, varias geografías"/>
-        <psc:chapter start="00:30:46" title="Conclusión"/>
-        <psc:chapter start="00:31:32" title="Claves para el estudio y la exposición"/>
+        <psc:chapter start="00:00:19" title="Introducción"/>
+        <psc:chapter start="00:01:48" title="1. El espacio geográfico: concepto, categorías y formas de análisis"/>
+        <psc:chapter start="00:08:00" title="2. De los saberes clásicos a la institucionalización científica"/>
+        <psc:chapter start="00:13:19" title="3. Renovación y pluralidad desde mediados del siglo XX"/>
+        <psc:chapter start="00:21:20" title="4. Debates y herramientas de la geografía contemporánea"/>
+        <psc:chapter start="00:28:06" title="5. Aplicación en el aula y normativa: un mismo problema, varias geografías"/>
+        <psc:chapter start="00:31:13" title="Conclusión"/>
+        <psc:chapter start="00:32:03" title="Claves para el estudio y la exposición"/>
       </psc:chapters>
     </item>
     <item>
@@ -320,7 +320,7 @@
       <title>Tema 15. Canadá y Estados Unidos</title>
       <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-15.html</link>
       <guid isPermaLink="false">opogina-geh-tema-15-hombre</guid>
-      <pubDate>Fri, 01 Jan 2027 08:00:52 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 09:00:52 +0100</pubDate>
       <description>Geografía. Canadá y EE. UU.: aspectos físicos y humanos. Voz sintética.</description>
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-15-hombre.mp3" length="10359932" type="audio/mpeg"/>
       <itunes:duration>1480</itunes:duration>
