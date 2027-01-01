@@ -404,6 +404,27 @@
       </psc:chapters>
     </item>
     <item>
+      <title>Tema 19. La población española</title>
+      <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-19.html</link>
+      <guid isPermaLink="false">opogina-geh-tema-19-hombre</guid>
+      <pubDate>Fri, 01 Jan 2027 22:33:11 +0000</pubDate>
+      <description>Geografía. La población española. Comportamiento demográfico. Fenómenos migratorios. Voz sintética.</description>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-19-hombre.mp3" length="11220794" type="audio/mpeg"/>
+      <itunes:duration>1603</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-19.jpg?v=2b1d0e79"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:20" title="Introducción"/>
+        <psc:chapter start="00:01:32" title="1. Fuentes y evolución de la población española"/>
+        <psc:chapter start="00:04:47" title="2. Una distribución muy desigual"/>
+        <psc:chapter start="00:08:31" title="3. El comportamiento demográfico"/>
+        <psc:chapter start="00:15:53" title="4. Los fenómenos migratorios"/>
+        <psc:chapter start="00:23:05" title="5. Aplicación en el aula y normativa"/>
+        <psc:chapter start="00:24:33" title="Conclusión"/>
+        <psc:chapter start="00:25:29" title="Claves para el estudio y la exposición"/>
+      </psc:chapters>
+    </item>
+    <item>
       <title>Tema 34. La América hispánica</title>
       <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-34.html</link>
       <guid isPermaLink="false">opogina-geh-tema-34-hombre</guid>
