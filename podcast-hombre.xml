@@ -341,7 +341,7 @@
       <title>Tema 16. Los países iberoamericanos</title>
       <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-16.html</link>
       <guid isPermaLink="false">opogina-geh-tema-16-hombre</guid>
-      <pubDate>Fri, 01 Jan 2027 11:25:02 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 12:25:03 +0100</pubDate>
       <description>Geografía. Los países iberoamericanos: problemática económica y social. Voz sintética.</description>
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-16-hombre.mp3" length="10509384" type="audio/mpeg"/>
       <itunes:duration>1501</itunes:duration>
@@ -357,6 +357,28 @@
         <psc:chapter start="00:22:02" title="6. Aplicación en el aula y normativa"/>
         <psc:chapter start="00:23:14" title="Conclusión"/>
         <psc:chapter start="00:24:03" title="Claves para el estudio y la exposición"/>
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Tema 17. La península ibérica: relieve, clima y vegetación</title>
+      <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-17.html</link>
+      <guid isPermaLink="false">opogina-geh-tema-17-hombre</guid>
+      <pubDate>Fri, 01 Jan 2027 14:31:07 +0000</pubDate>
+      <description>Geografía. La península ibérica: relieve, clima y vegetación. Diversidad regional de la España peninsular e insular. Voz sintética.</description>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-17-hombre.mp3" length="9955282" type="audio/mpeg"/>
+      <itunes:duration>1422</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-17.jpg?v=5be48b64"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:22" title="Introducción"/>
+        <psc:chapter start="00:01:31" title="1. Una península entre dos mares y dos continentes"/>
+        <psc:chapter start="00:03:15" title="2. El relieve: historia geológica y unidades"/>
+        <psc:chapter start="00:07:13" title="3. El clima y las aguas"/>
+        <psc:chapter start="00:10:49" title="4. La vegetación: dominios, pisos y paisaje humano"/>
+        <psc:chapter start="00:15:21" title="5. Diversidad regional peninsular e insular"/>
+        <psc:chapter start="00:20:46" title="6. Aplicación en el aula y normativa"/>
+        <psc:chapter start="00:21:50" title="Conclusión"/>
+        <psc:chapter start="00:22:39" title="Claves para el estudio y la exposición"/>
       </psc:chapters>
     </item>
     <item>
