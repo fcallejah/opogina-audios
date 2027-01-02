@@ -11,8 +11,8 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:category text="Education"/>
-    <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratula2-mujer.jpg?v=466e2aeb"/>
-    <image><url>https://fcallejah.github.io/opogina-geh/assets/audio/caratula2-mujer.jpg?v=466e2aeb</url><title>OPÓgina GEH · Voz femenina</title><link>https://fcallejah.github.io/opogina-geh/escuchar.html</link></image>
+    <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratula2-mujer.jpg?v=66278d54"/>
+    <image><url>https://fcallejah.github.io/opogina-geh/assets/audio/caratula2-mujer.jpg?v=66278d54</url><title>OPÓgina GEH · Voz femenina</title><link>https://fcallejah.github.io/opogina-geh/escuchar.html</link></image>
     <item>
       <title>Tema 1. El espacio geográfico</title>
       <link>https://fcallejah.github.io/opogina-geh/apuntes/tema-1.html</link>
@@ -130,7 +130,7 @@
       <enclosure url="https://fcallejah.github.io/opogina-audios/tema-72-mujer.mp3" length="12877692" type="audio/mpeg"/>
       <itunes:duration>1840</itunes:duration>
       <itunes:episode>72</itunes:episode>
-      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-72.jpg?v=f91aad5c"/>
+      <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-72.jpg?v=9467567f"/>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:22" title="Introducción"/>
         <psc:chapter start="00:01:23" title="1. Cambio social y acción colectiva"/>
