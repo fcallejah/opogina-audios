@@ -538,20 +538,20 @@
       <guid isPermaLink="false">opogina-geh-tema-72-hombre</guid>
       <pubDate>Sun, 27 Dec 2026 19:13:25 +0100</pubDate>
       <description>Mundo actual. Cambio social y movimientos alternativos. Feminismo, pacifismo y ecologismo. Voz sintética.</description>
-      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-72-hombre.mp3" length="13898293" type="audio/mpeg"/>
-      <itunes:duration>1985</itunes:duration>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-72-hombre.mp3" length="18090565" type="audio/mpeg"/>
+      <itunes:duration>2584</itunes:duration>
       <itunes:episode>72</itunes:episode>
       <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-72.jpg?v=f91aad5c"/>
       <psc:chapters version="1.2">
-        <psc:chapter start="00:00:23" title="Introducción"/>
-        <psc:chapter start="00:01:28" title="1. Cambio social y acción colectiva"/>
-        <psc:chapter start="00:05:36" title="2. El feminismo"/>
-        <psc:chapter start="00:13:01" title="3. El pacifismo"/>
-        <psc:chapter start="00:18:03" title="4. El ecologismo"/>
-        <psc:chapter start="00:24:08" title="5. Convergencias, resultados y límites"/>
-        <psc:chapter start="00:30:14" title="6. Aplicación en el aula y normativa"/>
-        <psc:chapter start="00:31:14" title="Conclusión"/>
-        <psc:chapter start="00:32:06" title="Claves para el estudio y la exposición"/>
+        <psc:chapter start="00:00:21" title="Introducción"/>
+        <psc:chapter start="00:01:27" title="1. Cambio social y acción colectiva"/>
+        <psc:chapter start="00:05:34" title="2. El feminismo"/>
+        <psc:chapter start="00:19:45" title="3. El pacifismo"/>
+        <psc:chapter start="00:26:25" title="4. El ecologismo"/>
+        <psc:chapter start="00:33:29" title="5. Convergencias, resultados y límites"/>
+        <psc:chapter start="00:39:45" title="6. Aplicación en el aula y normativa"/>
+        <psc:chapter start="00:40:45" title="Conclusión"/>
+        <psc:chapter start="00:41:37" title="Claves para el estudio y la exposición"/>
       </psc:chapters>
     </item>
   </channel>
