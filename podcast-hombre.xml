@@ -517,8 +517,8 @@
       <guid isPermaLink="false">opogina-geh-tema-53-hombre</guid>
       <pubDate>Wed, 30 Dec 2026 16:13:41 +0100</pubDate>
       <description>Historia. La dictadura franquista: régimen político, evolución social y económica. Voz sintética.</description>
-      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-53-hombre.mp3" length="11209957" type="audio/mpeg"/>
-      <itunes:duration>1601</itunes:duration>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-53-hombre.mp3" length="11200381" type="audio/mpeg"/>
+      <itunes:duration>1600</itunes:duration>
       <itunes:episode>53</itunes:episode>
       <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-53.jpg?v=786dea14"/>
       <psc:chapters version="1.2">
@@ -527,9 +527,9 @@
         <psc:chapter start="00:05:33" title="2. Evolución política del régimen"/>
         <psc:chapter start="00:13:06" title="3. Evolución económica"/>
         <psc:chapter start="00:18:18" title="4. Transformación social, cultura y oposición"/>
-        <psc:chapter start="00:23:53" title="5. Aplicación en el aula y normativa"/>
-        <psc:chapter start="00:24:58" title="Conclusión"/>
-        <psc:chapter start="00:25:45" title="Claves para el estudio y la exposición"/>
+        <psc:chapter start="00:23:52" title="5. Aplicación en el aula y normativa"/>
+        <psc:chapter start="00:24:57" title="Conclusión"/>
+        <psc:chapter start="00:25:43" title="Claves para el estudio y la exposición"/>
       </psc:chapters>
     </item>
     <item>
