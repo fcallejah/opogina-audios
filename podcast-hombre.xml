@@ -106,8 +106,8 @@
       <guid isPermaLink="false">opogina-geh-tema-5-hombre</guid>
       <pubDate>Mon, 28 Dec 2026 13:05:47 +0100</pubDate>
       <description>Geografía. La acción humana sobre el medio. Problemática actual. Voz sintética.</description>
-      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-5-hombre.mp3" length="10204455" type="audio/mpeg"/>
-      <itunes:duration>1458</itunes:duration>
+      <enclosure url="https://fcallejah.github.io/opogina-audios/tema-5-hombre.mp3" length="10199163" type="audio/mpeg"/>
+      <itunes:duration>1457</itunes:duration>
       <itunes:episode>5</itunes:episode>
       <itunes:image href="https://fcallejah.github.io/opogina-geh/assets/audio/caratulas/tema-5.jpg?v=527a16f0"/>
       <psc:chapters version="1.2">
@@ -115,11 +115,11 @@
         <psc:chapter start="00:01:29" title="1. Sociedad y medio: conceptos e interpretaciones"/>
         <psc:chapter start="00:05:22" title="2. Las etapas de la transformación"/>
         <psc:chapter start="00:08:35" title="3. La problemática actual"/>
-        <psc:chapter start="00:14:55" title="4. Una crisis desigual"/>
-        <psc:chapter start="00:17:26" title="5. Las respuestas"/>
-        <psc:chapter start="00:21:08" title="6. Aplicación en el aula y normativa"/>
+        <psc:chapter start="00:14:54" title="4. Una crisis desigual"/>
+        <psc:chapter start="00:17:25" title="5. Las respuestas"/>
+        <psc:chapter start="00:21:07" title="6. Aplicación en el aula y normativa"/>
         <psc:chapter start="00:22:19" title="Conclusión"/>
-        <psc:chapter start="00:23:15" title="Claves para el estudio y la exposición"/>
+        <psc:chapter start="00:23:14" title="Claves para el estudio y la exposición"/>
       </psc:chapters>
     </item>
     <item>
